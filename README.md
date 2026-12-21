@@ -6,7 +6,7 @@
 
 | 浏览器 | 官方商店（详情页直链） | 当前版本 |
 |---|---|---|
-| **Chrome**（Chromium 102+） | https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc | v1.7.0（v1.7.1 审核中） |
+| **Chrome**（Chromium 102+） | https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc | v1.7.1 |
 | **Microsoft Edge**（Chromium 102+） | https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk | v1.7.1 |
 | 网页版（免安装） | <https://socks5ip.com.cn/ip-check/> | — |
 
@@ -135,7 +135,7 @@ One click on the toolbar icon tells you what your exit IP actually is — withou
 - **Right-click any IPv4 address** on a page to look up its ASN, hosting flag and public abuse signal (v1.6.0)
 - **Optional always-on mini panel** docked to the right edge of the page (opt-in; no injection by default)
 
-Install: [Chrome Web Store](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc) ｜ [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk) ｜ Web version: <https://socks5ip.com.cn/ip-check/>
+Install: [Chrome Web Store](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc) ｜ [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk) ｜ Web version: <https://socks5ip.com.cn/ip-check/>
 
 Permissions: `storage`, `scripting`, `contextMenus` and two hosts (`socks5ip.com.cn`, `ipwho.is`). **No `proxy`, no `webRequest`, no `cookies`** — the extension never proxies traffic, never changes your proxy settings, never reads page content and never logs browsing history. The optional `*://*/*` permission is only requested when you explicitly enable the docked panel.
 
