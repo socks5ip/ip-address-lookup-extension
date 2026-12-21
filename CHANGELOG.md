@@ -1,7 +1,7 @@
 # 更新记录 · IP地址查询（全网低价IP 浏览器扩展）
 
 > 只记功能与权限变化，与商店「此版本的新功能」字段同口径。
-> 安装： [Chrome 应用商店](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc) ｜ [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk)
+> 安装： [Chrome 应用商店](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc) ｜ [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk)
 
 ## v1.7.1 — 缺陷修复
 
