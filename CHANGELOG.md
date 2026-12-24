@@ -3,7 +3,7 @@
 > 只记功能与权限变化，与商店「此版本的新功能」字段同口径。
 > 安装： [Chrome 应用商店](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc) ｜ [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk)
 
-## v1.7.2 — 评分入口、首次使用提示、英文界面（审核中）
+## v1.7.2 — 评分入口、首次使用提示、英文界面
 
 - 弹窗底部新增一行「觉得好用？到商店给个评分」文字入口：Chrome 进 Chrome 应用商店评价页，Edge 进 Microsoft Edge 加载项详情页；只放入口，不奖励、不索要好评。
 - 首次打开弹窗时提示一次：右键任意 IP 可查询；点右上角图钉可把面板钉在网页右侧常驻（关闭后不再出现）。
