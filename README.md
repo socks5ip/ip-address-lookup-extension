@@ -2,7 +2,7 @@
 
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/fmnbafkaieddkecpmfknhnfhckhamkoc?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc)
 [![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/fmnbafkaieddkecpmfknhnfhckhamkoc?label=install%20users)](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc)
-[![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-1.7.1-0078D7?logo=microsoftedge&logoColor=white&v=1)](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-1.7.2-0078D7?logo=microsoftedge&logoColor=white&v=2)](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk)
 [![Website](https://img.shields.io/badge/website-socks5ip.com.cn%2Fip--check-2563eb)](https://socks5ip.com.cn/ip-check/)
 
 > 点一下浏览器工具栏图标，不用打开任何网页，就能看清这台设备的**出口 IP、归属地、ASN 与运营商**，
@@ -11,8 +11,8 @@
 
 | 浏览器 | 官方商店（详情页直链） | 当前版本 |
 |---|---|---|
-| **Chrome**（Chromium 102+） | https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc | v1.7.1（v1.7.2 审核中） |
-| **Microsoft Edge**（Chromium 102+） | https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk | v1.7.1（v1.7.2 审核中） |
+| **Chrome**（Chromium 102+） | https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc | v1.7.2 |
+| **Microsoft Edge**（Chromium 102+） | https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk | v1.7.2 |
 | 网页版（免安装） | <https://socks5ip.com.cn/ip-check/> | — |
 
 > 只从上面两个官方商店安装。本仓库是**展示与文档仓**，不提供安装包下载、也没有第三方镜像分发；
@@ -94,7 +94,7 @@
 
 | 版本 | 一句话 |
 |---|---|
-| v1.7.2（审核中） | 弹窗底部加「觉得好用？到商店给个评分」入口；首次打开提示一次右键任意 IP 查询与常驻小窗；新增英文语言包（_locales/en）；中文短描述补「查IP」「IP查询」。无新增权限 |
+| v1.7.2 | 弹窗底部加「觉得好用？到商店给个评分」入口；首次打开提示一次右键任意 IP 查询与常驻小窗；新增英文语言包（_locales/en）；中文短描述补「查IP」「IP查询」。无新增权限 |
 | v1.7.1 | 缺陷修复：记住小窗展开/收起状态；小窗「机房」判定只认内置 ASN 表，与弹窗口径一致。无新增权限 |
 | v1.7.0 | 两条出口分开看、每次打开重新检测并提示「出口已变」、复制完整报告、来源按浏览器区分 |
 | v1.6.0 | 选中文字右键查任意 IP（新增 `contextMenus`） |
